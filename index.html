@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIJI TERRACE｜撮影セット構成</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0e1016;--paper:#f4f1ea;--ink:#14161c;--stone:#8c877d;--mist:#a9acb8;--sub:#4f535e;--line:#ddd7cb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#22242a;color:var(--ink);font-family:"Zen Kaku Gothic New","Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+
+.sitenav{background:var(--night);color:var(--paper);display:flex;align-items:center;gap:16px;padding:10px 18px;font-family:"Jost","Zen Kaku Gothic New",sans-serif;letter-spacing:.16em;font-size:11px;text-transform:uppercase;border-bottom:1px solid #2a2c34}
+.sitenav .brand{display:flex;align-items:center;gap:10px;letter-spacing:.27em;font-size:13px;font-weight:300}
+.sitenav .brand svg{width:26px;height:26px}
+.sitenav .doc{margin-left:auto;padding:6px 10px;border:1px solid #3a3d47;font-family:"Zen Kaku Gothic New",sans-serif;letter-spacing:.08em;font-size:12px;text-transform:none}
+
+main{max-width:1320px;margin:auto;padding:18px;display:grid;gap:18px}
+.page{position:relative;width:100%;min-width:0;aspect-ratio:16/9;min-height:580px;padding:4.6% 6.2% 4.2%;overflow:clip;background:var(--paper);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.page.auto{aspect-ratio:auto;min-height:0}
+.dark{background:var(--night);color:var(--paper)}
+.header,.footer{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.label,.wordmark,.footer,.eyebrow,.num{font-family:"Jost","Zen Kaku Gothic New",sans-serif;letter-spacing:.17em;text-transform:uppercase;font-weight:400}
+.label,.footer{font-size:11px;color:var(--sub)}
+.dark .label,.dark .footer{color:var(--mist)}
+.wordmark{font-size:14px;letter-spacing:.27em;font-weight:300}
+.footer{border-top:1px solid var(--line);padding-top:12px}
+.dark .footer{border-color:#34363e}
+.footer span{word-break:keep-all;overflow-wrap:anywhere}
+.footer span:last-child{white-space:nowrap;flex-shrink:0}
+.eyebrow{font-size:12px;color:var(--sub);margin-bottom:8px}
+.dark .eyebrow{color:var(--mist)}
+.title{font-family:"Zen Old Mincho","Noto Serif JP","Yu Mincho",serif;font-weight:600;letter-spacing:.015em;font-size:clamp(26px,3.2vw,42px);line-height:1.4;margin:0 0 10px}
+.sub{color:var(--sub);font-size:clamp(13px,1.2vw,16px);line-height:1.8;margin:0}
+.dark .sub{color:var(--mist)}
+.note{font-size:11px;line-height:1.7;color:var(--sub);margin:0}
+.dark .note{color:var(--mist)}
+.title,.sub,.note,.eyebrow,li,figcaption{word-break:keep-all;overflow-wrap:anywhere}
+.prism{display:flex;width:44px;height:3px;margin:14px 0 18px}
+.prism i{flex:1}
+
+/* 01 見出し */
+.intro{padding:3.4% 6.2%}
+.intro .title{font-size:clamp(24px,2.6vw,34px);margin:0 0 8px}
+.intro .meta{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:14px}
+
+/* 02 半分の円＋席順 */
+.concept{display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:center;flex:1;min-height:0}
+.concept svg{width:100%;height:auto;max-height:100%;display:block}
+.seats{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line)}
+.seats li{display:grid;grid-template-columns:2.2em 1fr;align-items:baseline;gap:8px;border-bottom:1px solid var(--line);padding:11px 0;font-size:clamp(15px,1.4vw,18px)}
+.seats .num{font-size:11px;color:var(--sub)}
+.seats li b{font-family:"Zen Old Mincho","Noto Serif JP",serif;font-weight:600}
+.seats li span{font-size:.82em;color:var(--sub);margin-left:.6em}
+
+/* 03 セット（画像を全面に） */
+.bleedpage{padding:0;justify-content:flex-end;color:var(--paper);background:var(--night);gap:0}
+.bleedpage .bleed{position:absolute;inset:0;margin:0;z-index:0}
+.bleedpage .bleed img{width:100%;height:100%;object-fit:cover}
+.bleedpage .bleed:before,.bleedpage .bleed:after{content:"";position:absolute;left:0;right:0;z-index:1}
+.bleedpage .bleed:before{top:0;height:20%;background:linear-gradient(rgba(14,16,22,.6),rgba(14,16,22,0))}
+.bleedpage .bleed:after{bottom:0;height:46%;background:linear-gradient(rgba(14,16,22,0),rgba(14,16,22,.86))}
+.bleedpage .header{position:absolute;left:0;right:0;top:0;padding:2.6% 3.4%;z-index:2}
+.bleedpage .header .label{color:#d8d6cf}
+.bleedpage .cap{position:relative;z-index:2;padding:0 3.4% 1.2%}
+.bleedpage .title{color:var(--paper)}
+.points{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 26px;font-size:clamp(13px,1.2vw,16px);line-height:1.7;color:#ecE9e2}
+.points li{position:relative;padding-left:14px}
+.points li:before{content:"";position:absolute;left:0;top:.75em;width:6px;height:1px;background:#d8d6cf}
+.bleedpage .footer{position:relative;z-index:2;border-top:0;padding:8px 3.4% 2.4%;color:#c9c7c0}
+
+/* 04 カメラ */
+.camera{display:grid;grid-template-columns:1.8fr 1fr;gap:5%;align-items:center;flex:1;min-height:0}
+.camera figure{margin:0;min-height:0;height:100%;display:flex;align-items:center}
+.camera a{display:block;height:100%}
+.camera img{width:auto;height:100%;max-width:100%;object-fit:contain;border:1px solid #2a2c34}
+.camera .zoomnote{display:none;margin-top:8px}
+
+/* 06・07 撮影イメージ */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px 2%}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:2400/1339;object-fit:cover}
+.gallery figcaption{font-size:13px;color:var(--mist);margin-top:8px;line-height:1.6}
+.gallery figcaption b{color:var(--paper);font-weight:500;margin-right:.6em}
+
+@media(max-width:850px){
+  main{padding:8px;gap:8px}
+  .page{aspect-ratio:auto;min-height:0;padding:7% 6% 5.5%;gap:20px}
+  .concept,.camera{grid-template-columns:1fr;gap:20px}
+  .concept svg{max-width:500px}
+  .camera figure,.camera a{height:auto}
+  .camera img{width:100%;height:auto}
+  .camera .zoomnote{display:block}
+  .bleedpage{display:flex;flex-direction:column;justify-content:flex-start;padding:0;gap:0}
+  .bleedpage .header{position:static;order:-1;padding:14px 16px 12px}
+  .bleedpage .bleed{position:relative;inset:auto;aspect-ratio:2400/1339}
+  .bleedpage .bleed:before,.bleedpage .bleed:after{display:none}
+  .bleedpage .cap{padding:16px 16px 0}
+  .points{flex-direction:column;gap:4px}
+  .bleedpage .footer{margin:16px 16px 0;padding:12px 0 16px;border-top:1px solid #34363e}
+}
+@media(max-width:500px){
+  .title{font-size:24px}
+  .intro .title{font-size:24px}
+  .wordmark{font-size:11px}
+  .label,.footer{font-size:9px}
+  .gallery{grid-template-columns:1fr;gap:16px}
+  .sitenav{gap:10px;padding:9px 12px}
+  .sitenav .brand span{display:none}
+}
+@media print{
+  @page{size:landscape;margin:0}
+  body{background:white}
+  .sitenav{display:none}
+  main{display:block;padding:0;max-width:none}
+  .page{break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="sitenav">
+  <span class="brand"><svg viewBox="0 0 240 240" aria-hidden="true"><path d="M36 132 A84 84 0 0 1 204 132" fill="none" stroke="#FF7B7B" stroke-width="13"/><path d="M56 132 A64 64 0 0 1 184 132" fill="none" stroke="#F6D872" stroke-width="13"/><path d="M76 132 A44 44 0 0 1 164 132" fill="none" stroke="#6DB9F0" stroke-width="13"/><line x1="36" y1="154" x2="204" y2="154" stroke="#FF7B7B" stroke-width="9" stroke-linecap="round" opacity="0.62"/><line x1="60" y1="174" x2="180" y2="174" stroke="#F6D872" stroke-width="9" stroke-linecap="round" opacity="0.42"/><line x1="88" y1="194" x2="152" y2="194" stroke="#6DB9F0" stroke-width="9" stroke-linecap="round" opacity="0.26"/></svg><span>NIJI TERRACE</span></span>
+  <span class="doc">撮影セット構成</span>
+</header>
+<main>
+
+<!-- 01 見出し -->
+<section class="page auto dark intro">
+  <div class="header"><span class="wordmark">NIJI TERRACE</span><span class="label">SET DESIGN</span></div>
+  <div>
+    <h1 class="title">撮影セット構成</h1>
+    <div class="prism"><i style="background:#ff7b7b"></i><i style="background:#ffb067"></i><i style="background:#f6d872"></i><i style="background:#8bd7a6"></i><i style="background:#6db9f0"></i><i style="background:#a190f2"></i></div>
+    <p class="sub">暖色の電飾を活かした、<wbr>海外のトーク番組のような<wbr>シネマティックな画づくりを目指します。</p>
+    <div class="meta">
+      <span class="note">撮影構成・画づくり：成瀬</span>
+    </div>
+  </div>
+  <div class="footer"><span>NIJI TERRACE　/　2026.12</span><span>01 / 06</span></div>
+</section>
+
+<!-- 02 半分の円＋席順 -->
+<section class="page">
+  <div class="header"><span class="wordmark">NIJI TERRACE</span><span class="label">SET / CONCEPT</span></div>
+  <div class="concept">
+    <svg viewBox="0 0 600 430" role="img" aria-label="出演者の半円と、カメラと視聴者の半円で、ひとつの円になる図">
+      <g fill="none" stroke-width="5">
+        <path d="M110 215 A190 190 0 0 1 490 215" stroke="#ff7b7b"/>
+        <path d="M126 215 A174 174 0 0 1 474 215" stroke="#f6d872"/>
+        <path d="M142 215 A158 158 0 0 1 458 215" stroke="#6db9f0"/>
+      </g>
+      <path d="M110 215 A190 190 0 0 0 490 215" fill="none" stroke="#8c877d" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+      <line x1="70" y1="215" x2="530" y2="215" stroke="#ddd7cb" stroke-width="1"/>
+      <g fill="#14161c">
+        <rect x="121" y="153" width="40" height="26" rx="5" transform="rotate(-73 141 166)"/>
+        <rect x="179" y="61" width="66" height="26" rx="5" transform="rotate(-32 212 74)"/>
+        <rect x="358" y="55" width="40" height="26" rx="5" transform="rotate(28 378 68)"/>
+        <rect x="423" y="145" width="66" height="26" rx="5" transform="rotate(70 456 158)"/>
+      </g>
+      <g font-family="Zen Kaku Gothic New, sans-serif" font-size="17" fill="#4f535e" text-anchor="middle">
+        <text x="72" y="152">MC</text>
+        <text x="176" y="28">パネラー</text>
+        <text x="410" y="22">ゲスト</text>
+        <text x="526" y="140">ホスト</text>
+      </g>
+      <g fill="#8c877d">
+        <rect x="438" y="331" width="16" height="12" rx="2" transform="rotate(-50 446 337)"/>
+        <rect x="372" y="381" width="16" height="12" rx="2" transform="rotate(-25 380 387)"/>
+        <rect x="292" y="399" width="16" height="12" rx="2"/>
+        <rect x="212" y="381" width="16" height="12" rx="2" transform="rotate(25 220 387)"/>
+        <rect x="146" y="331" width="16" height="12" rx="2" transform="rotate(50 154 337)"/>
+      </g>
+      <text x="300" y="190" font-family="Zen Kaku Gothic New, sans-serif" font-size="18" fill="#14161c" text-anchor="middle">出演者の側</text>
+      <text x="300" y="300" font-family="Zen Kaku Gothic New, sans-serif" font-size="18" fill="#4f535e" text-anchor="middle">カメラと視聴者の側</text>
+    </svg>
+    <div>
+      <div class="eyebrow">HALF CIRCLE</div>
+      <h2 class="title">半分の円</h2>
+      <p class="sub">出演者のソファを半円に並べ、<wbr>カメラと視聴者の側が<wbr>もう半分になって、<wbr>円（虹）になる。</p>
+      <ol class="seats">
+        <li><span class="num">01</span><div><b>MC</b></div></li>
+        <li><span class="num">02</span><div><b>パネラー</b><span>2名</span></div></li>
+        <li><span class="num">03</span><div><b>ゲスト</b></div></li>
+        <li><span class="num">04</span><div><b>ホスト</b><span>大賀・成瀬</span></div></li>
+      </ol>
+      <p class="note" style="margin-top:10px">席順はカメラ側から見て左から。</p>
+    </div>
+  </div>
+  <div class="footer"><span>NIJI TERRACE　/　SET DESIGN</span><span>02 / 06</span></div>
+</section>
+
+<!-- 03 セット -->
+<section class="page bleedpage">
+  <figure class="bleed"><img src="images/stage.jpg" alt="人のいないセット。光る本棚とグリーンを背に、革のソファが半円に並ぶ" width="2400" height="1339"></figure>
+  <div class="header"><span class="wordmark">NIJI TERRACE</span><span class="label">SET</span></div>
+  <div class="cap">
+    <h2 class="title">セットイメージ</h2>
+  </div>
+  <div class="footer"><span>NIJI TERRACE　/　SET DESIGN</span><span>03 / 06</span></div>
+</section>
+
+<!-- 04 カメラ -->
+<section class="page dark">
+  <div class="header"><span class="wordmark">NIJI TERRACE</span><span class="label">CAMERA</span></div>
+  <div class="camera">
+    <figure><a href="images/camera.jpg" target="_blank" rel="noopener"><img src="images/camera.jpg" alt="カメラ配置案。上から見た図で、下がカメラ側" width="2400" height="1920"></a></figure>
+    <div>
+      <div class="eyebrow">CAMERA PLAN</div>
+      <h2 class="title">カメラ配置</h2>
+      <p class="sub">5台（固定5）。<wbr>すべて手前の半円に並ぶ。</p>
+      <p class="note zoomnote">図をタップすると拡大します。</p>
+    </div>
+  </div>
+  <div class="footer"><span>NIJI TERRACE　/　SET DESIGN</span><span>04 / 06</span></div>
+</section>
+
+<!-- 05 撮影イメージ：全景・フリップ -->
+<section class="page auto dark">
+  <div class="header"><span class="wordmark">NIJI TERRACE</span><span class="label">SHOTS / WIDE</span></div>
+  <h2 class="title">撮影イメージ｜引き</h2>
+  <div class="gallery">
+    <figure><img src="images/wide.jpg" alt="全景。出演者6人が半円のソファに座る" width="2400" height="1339"><figcaption><b>全景</b></figcaption></figure>
+    <figure><img src="images/flip.jpg" alt="出演者全員が一斉にフリップを出す場面" width="2400" height="1339"><figcaption><b>フリップ</b>全員が一斉に出す場面</figcaption></figure>
+  </div>
+  <div class="footer"><span>NIJI TERRACE　/　SET DESIGN</span><span>05 / 06</span></div>
+</section>
+
+<!-- 06 撮影イメージ：寄り -->
+<section class="page auto dark">
+  <div class="header"><span class="wordmark">NIJI TERRACE</span><span class="label">SHOTS / CLOSE-UP</span></div>
+  <h2 class="title">撮影イメージ｜寄り</h2>
+  <div class="gallery">
+    <figure><img src="images/guest.jpg" alt="ゲストの寄り" width="2400" height="1339"><figcaption><b>ゲスト</b></figcaption></figure>
+    <figure><img src="images/mc.jpg" alt="MCの寄り" width="2400" height="1339"><figcaption><b>MC</b></figcaption></figure>
+    <figure><img src="images/hosts.jpg" alt="ホストの2ショット。左に大賀、右に成瀬" width="2400" height="1339"><figcaption><b>ホスト2ショット</b>左 大賀・右 成瀬</figcaption></figure>
+    <figure><img src="images/panel.jpg" alt="パネラー" width="2400" height="1339"><figcaption><b>パネラー</b></figcaption></figure>
+  </div>
+  <div class="footer"><span>画像はイメージです。</span><span>06 / 06</span></div>
+</section>
+
+</main>
+</body>
+</html>
